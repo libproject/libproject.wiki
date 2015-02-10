@@ -9,17 +9,7 @@
 [ ]           [co]         [hard linking to .libproj files. This means no way to open files like .json, .txt, etc by OwnManager]  
 
 [ ]           [co]         [project must watching for modified files in realtime]  
-
-[ ]           [ ]         []  
-
-[ ]           [ ]         []  
-
-[ ]           [ ]         []  
-
-[ ]           [ ]         []  
   
-  
-
 ***
 
 Legend:  
