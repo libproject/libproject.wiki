@@ -2,7 +2,9 @@
 
 [x]           [cr]         [support of project consists of several files with relative pathes]  
 
-[ ]           [cr]         [support of creating new files]  
+[x]           [cr]         [support of creating new files]  
+
+[ ]           [ma]         [support of subprojects]  
 
 [ ]           [mi]         [support of differentiation of files to: headers, sources, recources, etc]  
 
@@ -15,5 +17,6 @@
 Legend:  
 x - implemented,  
 cr - critical,  
+ma - major,  
 co - common,  
 mi - minor
