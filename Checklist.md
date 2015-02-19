@@ -9,6 +9,6 @@
   
 [LPROJ-9](http://mk.myjetbrains.com/youtrack/issue/LPROJ-9): Make libproject opening only *.libproject files
 ***
-[x] Creating xml-file which defines new mime type. (it isn't must be merely MIME-type of JSON format)  
+[x] Creating xml-file which defines new mime type. (it mustn't be merely MIME-type of JSON format)  
 [] Implementing some code for registering new mime type when plugin launching up.  
 [] ... workaround with ".libproject"-suffix.
