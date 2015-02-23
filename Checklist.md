@@ -19,7 +19,7 @@
 ***
 [x] Implementing basic wizard without generating files.  
 [x] Creating a template which must be used by wizard. Wizard should instantiate that template and write in lproj(json) format to project file data that describes what files are related to project.  
-\(x) From template instantiates only project file.  
-\(x) Template assumes project file and source file.  
++(x) From template instantiates only project file.  
++(x) Template assumes project file and source file.  
 
 [Nota bene](http://doc-snapshot.qt-project.org/qtcreator-extending/qtcreator-dev-wizards.html)
