@@ -17,9 +17,9 @@
   
 [LPROJ-10](http://mk.myjetbrains.com/youtrack/issue/LPROJ-10): libproject should be available in master Create Project
 ***
-[ ] Implementing basic wizard without generating files.  
-[ ] Creating a template which must be used by wizard. Wizard should instantiate that template and write in lproj(json) format to project file data that describes what files are related to project.  
-====( ) From template instantiates only project file.  
-====( ) Template assumes project file and two source files: header and source.  
-[ ] I don't know yet what will be needed too. :)
+[x] Implementing basic wizard without generating files.  
+[x] Creating a template which must be used by wizard. Wizard should instantiate that template and write in lproj(json) format to project file data that describes what files are related to project.  
+\(x) From template instantiates only project file.  
+\(x) Template assumes project file and source file.  
+
 [Nota bene](http://doc-snapshot.qt-project.org/qtcreator-extending/qtcreator-dev-wizards.html)
