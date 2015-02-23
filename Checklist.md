@@ -22,3 +22,4 @@
 ====( ) From template instantiates only project file.  
 ====( ) Template assumes project file and two source files: header and source.  
 [ ] I don't know yet what will be needed too. :)
+[Nota bene](http://doc-snapshot.qt-project.org/qtcreator-extending/qtcreator-dev-wizards.html)
