@@ -18,5 +18,5 @@
 [LPROJ-10](http://mk.myjetbrains.com/youtrack/issue/LPROJ-10): libproject should be available in master Create Project
 ***
 [] Implementing basic wizard without generating files.  
-[] Creating a template which must be used by wizard where it should write in lproj(json) format info what files related to project.  
+[] Creating a template which must be used by wizard. Wizard should instantiate that template and write in lproj(json) format to project file data that describes what files are related to project.  
 [] I don't know yet what will be needed too. :)
