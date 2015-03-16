@@ -21,8 +21,6 @@
 [x] Creating a template which must be used by wizard. Wizard should instantiate that template and write in lproj(json) format to project file data that describes what files are related to project.  
 +(x) From template instantiates only project file.  
 +(x) Template assumes project file and source file.  
-
-[Nota bene](http://doc-snapshot.qt-project.org/qtcreator-extending/qtcreator-dev-wizards.html)  
   
   
 [LPROJ-13](http://mk.myjetbrains.com/youtrack/issue/LPROJ-13): Move all json relative code to separate library
