@@ -22,4 +22,25 @@
 +(x) From template instantiates only project file.  
 +(x) Template assumes project file and source file.  
 
-[Nota bene](http://doc-snapshot.qt-project.org/qtcreator-extending/qtcreator-dev-wizards.html)
+[Nota bene](http://doc-snapshot.qt-project.org/qtcreator-extending/qtcreator-dev-wizards.html)  
+  
+  
+[LPROJ-13](http://mk.myjetbrains.com/youtrack/issue/LPROJ-13): Move all json relative code to separate library
+***
+[x] Rewriting interface code for matching OO-paradigm of "interface": abstract interface and realization.  
+[x] Implementing Factory pattern for contolling creation project instances.  
+[x] Implementing Singleton pattern for factory instance.  
+[x] Moving code of libroject-API to shared library (.so).  
+  
+  
+[LPROJ-14](http://mk.myjetbrains.com/youtrack/issue/LPROJ-14): Add tests to libproject library
+***
+[x] Creating GoogleTest instance for API and writing tests to it.  
+[x] Implementing Makefile target via QMake called "coverage" for code coverage reports. Reports must be generated on user demand by gcov + gcovr bunlde in html format.  
+  
+  
+[LPROJ-12](http://mk.myjetbrains.com/youtrack/issue/LPROJ-12): Subprojects should be implemented
+***
+[]  
+[]  
+[]  
