@@ -12,6 +12,7 @@ All tasks which related to code, like:
 * Found issues: leaks, dead code, strange code, unreadable code
 * Refactoring
 * Coverage improving
+
 And whole other, code quality related tasks should be placed on github's [tracker](https://github.com/libproject/libproject/issues). 
 
 **Note**: such tasks have much priority than business task. Yep it's educational project, an we'll try to keep our code more or less readable and smooth.
